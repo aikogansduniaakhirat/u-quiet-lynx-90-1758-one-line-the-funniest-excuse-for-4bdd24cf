@@ -1,0 +1,11 @@
+{
+  "name": "u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A program that writes one line to /output/entry.txt: the funniest one-line excuse for being late to work, 140 characters at most.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
